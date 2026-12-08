@@ -1,2 +1,2 @@
-# hw01-hello-
+# hw01-hello
  My first JavaScript project
